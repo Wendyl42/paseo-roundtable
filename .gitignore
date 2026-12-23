@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# Local Paseo data and exported conversations
+.paseo/
+plugin-data/
+roundtable.sqlite3*
+roundtable-exports/
+/6. Agent观察室/对话导出/

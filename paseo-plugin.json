@@ -1,0 +1,15 @@
+{
+  "id": "paseo-roundtable",
+  "name": "Roundtable Chat",
+  "description": "Multi-agent casual chat rooms with unread-cursor context sync and zero forced consensus",
+  "media": [],
+  "translations": {
+    "zh-CN": {
+      "name": "群聊室 (Roundtable)",
+      "description": "多模型平起平坐的发散闲聊房间，按未读游标自动增量同步原话"
+    }
+  },
+  "requirements": {
+    "paseo": ">=0.21.1"
+  }
+}
